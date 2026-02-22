@@ -16,6 +16,9 @@
 
 The AI Commerce Assistant frontend is a modern React application that provides an intuitive chat interface for interacting with an AI-powered shopping assistant. Built with React, TypeScript, and Tailwind CSS, it offers a seamless shopping experience through natural language conversations and image-based product searches.
 
+## Live Demo
+- App: https://ai-commerce.quyducdo.com
+
 ## Features
 
 ### Core Features
